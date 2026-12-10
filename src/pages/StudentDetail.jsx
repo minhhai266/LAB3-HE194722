@@ -1,6 +1,6 @@
 import React from "react";
 import { Link, useParams } from "react-router-dom";
-import { Container, Card, Button, Row, Col, Badge } from "react-bootstrap";
+import { Container, Card, Button, Row, Col } from "react-bootstrap";
 import imgs from "../datas/img1.jpg";
 
 function StudentDetail({ students }) {
@@ -57,7 +57,7 @@ function StudentDetail({ students }) {
                     <tr>
                       <th>Major</th>
                       <td>
-                        <Badge>{student.major}</Badge>
+                        {student.major}
                       </td>
                     </tr>
                     <tr>

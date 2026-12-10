@@ -4,11 +4,16 @@
 }
 
 .home-banner {
-    background: #fff;
-    border: 1px solid #bbb;
+    background: #eef5fc;
+    border: 1px solid #c7d9eb;
+    border-left: 4px solid #477eae;
     border-radius: 2px;
     padding: 24px;
     margin-bottom: 24px;
+}
+
+.home-banner h1 {
+    color: #2e567a;
 }
 
 .stat-tile {
@@ -26,6 +31,19 @@
 .stat-tile-value {
     font-size: 24px;
     font-weight: bold;
-    color: #222;
+    color: #376d9b;
     margin: 0;
+}
+
+.home-page .btn-success {
+    background: #477eae;
+    border-color: #477eae;
+    color: #fff;
+}
+
+.home-page .btn-success:hover,
+.home-page .btn-success:focus-visible {
+    background: #36658e;
+    border-color: #36658e;
+    color: #fff;
 }

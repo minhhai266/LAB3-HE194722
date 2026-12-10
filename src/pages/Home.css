@@ -1,0 +1,33 @@
+.home-page {
+    min-height: calc(100vh - 65px);
+    background-color: #a9c9e9;
+}
+
+.home-banner {
+    background-color: #bfcdf9;
+    border: 1px solid #a9bfdc;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.stat-tile {
+    background-color: #8391eb;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #198754;
+    border-radius: 8px;
+}
+
+.stat-tile-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.stat-tile-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}

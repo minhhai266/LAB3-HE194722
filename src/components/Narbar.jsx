@@ -8,9 +8,11 @@ function Header() {
           MinhHai Management System
         </Link>
 
-        <NavLink to="/">Home</NavLink>
-        <NavLink to="/students">Students</NavLink>
-        <NavLink to="/favorite">Favorites (0)</NavLink>
+        <div className="nav-links">
+          <NavLink to="/">Home</NavLink>
+          <NavLink to="/students">Students</NavLink>
+          <NavLink to="/favorite">Favorites (0)</NavLink>
+        </div>
       </nav>
     </header>
   );

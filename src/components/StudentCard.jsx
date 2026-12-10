@@ -31,6 +31,13 @@ function StudentCard({ id, name, major, gpa }) {
           >
             Details
           </Button>
+          <Button
+            variant="outline-success"
+            size="sm"
+            className="w-100 rounded-pill"
+          >
+            Favorite
+          </Button>
         </div>
       </Card.Body>
     </Card>

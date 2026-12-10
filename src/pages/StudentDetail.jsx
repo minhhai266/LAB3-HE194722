@@ -28,7 +28,7 @@ function StudentDetail({ students }) {
 
   return (
     <Container className="py-5">
-      <Card>
+      <Card className="border-0">
         <Card.Body className="p-4">
           <Row className="align-items-center g-4">
             <Col xs={12} md={3} className="text-center">
@@ -43,30 +43,20 @@ function StudentDetail({ students }) {
             </Col>
             <Col xs={12} md={9}>
               <h3 className="fw-bold mb-3">Student Details</h3>
-              <div className="table-responsive">
-                <table className="table table-bordered mb-3">
-                  <tbody>
-                    <tr>
-                      <th style={{ width: "180px" }}>Student ID</th>
-                      <td>{student.id}</td>
-                    </tr>
-                    <tr>
-                      <th>Full Name</th>
-                      <td>{student.name}</td>
-                    </tr>
-                    <tr>
-                      <th>Major</th>
-                      <td>
-                        {student.major}
-                      </td>
-                    </tr>
-                    <tr>
-                      <th>GPA</th>
-                      <td>{student.gpa.toFixed(2)}</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
+              <ul className="list-unstyled mb-3">
+                <li className="mb-2">
+                  <strong>Student ID:</strong> {student.id}
+                </li>
+                <li className="mb-2">
+                  <strong>Full Name:</strong> {student.name}
+                </li>
+                <li className="mb-2">
+                  <strong>Major:</strong> {student.major}
+                </li>
+                <li>
+                  <strong>GPA:</strong> {student.gpa.toFixed(2)}
+                </li>
+              </ul>
               <Button
                 as={Link}
                 to="/students"

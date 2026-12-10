@@ -32,10 +32,17 @@ main {
   gap: 16px;
 }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 60%;
+  margin-left: auto;
+}
+
 .brand {
   font-size: 22px;
   font-weight: bold;
-  margin-right: 16px;
 }
 
 .navbar a {
@@ -174,6 +181,10 @@ th, td {
 
   .brand {
     width: 100%;
-    margin-right: 0;
+  }
+
+  .nav-links {
+    width: 100%;
+    margin-left: 0;
   }
 }

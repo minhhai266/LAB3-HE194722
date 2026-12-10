@@ -4,11 +4,6 @@ function Pagination({ currentPage, totalPages, onPageChange }) {
   return (
     <nav aria-label="Student list pages" className="d-flex justify-content-center mt-4">
       <BootstrapPagination className="mb-0">
-        <BootstrapPagination.First
-          onClick={() => onPageChange(1)}
-          disabled={currentPage === 1}
-          aria-label="First page"
-        />
         <BootstrapPagination.Prev
           onClick={() => onPageChange(currentPage - 1)}
           disabled={currentPage === 1}
@@ -29,11 +24,6 @@ function Pagination({ currentPage, totalPages, onPageChange }) {
           onClick={() => onPageChange(currentPage + 1)}
           disabled={currentPage === totalPages}
           aria-label="Next page"
-        />
-        <BootstrapPagination.Last
-          onClick={() => onPageChange(totalPages)}
-          disabled={currentPage === totalPages}
-          aria-label="Last page"
         />
       </BootstrapPagination>
     </nav>

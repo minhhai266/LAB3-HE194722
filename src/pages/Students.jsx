@@ -6,11 +6,8 @@ import { Container, Row, Col, Form } from "react-bootstrap";
 const ITEMS_PER_PAGE = 5;
 
 function Students({ students }) {
-  // search by name
   const [searchTerm, setSearchTerm] = useState("");
-  // filter by major
   const [selectedMajor, setSelectedMajor] = useState("ALL");
-  // sort by gpa
   const [sortOrder, setSortOrder] = useState("none");
   const [currentPage, setCurrentPage] = useState(1);
 

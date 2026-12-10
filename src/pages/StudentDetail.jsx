@@ -27,11 +27,11 @@ function StudentDetail({ students }) {
   }
 
   return (
-    <Container className="py-5" style={{ maxWidth: "640px" }}>
+    <Container className="py-5">
       <Card>
         <Card.Body className="p-4">
           <Row className="align-items-center g-4">
-            <Col xs={12} sm={4} className="text-center">
+            <Col xs={12} md={3} className="text-center">
               <img
                 src={imgs}
                 alt={student.name}
@@ -41,14 +41,31 @@ function StudentDetail({ students }) {
                 style={{ objectFit: "contain" }}
               />
             </Col>
-            <Col xs={12} sm={8}>
-              <div className="text-muted small">{student.id}</div>
-              <h3 className="fw-bold mb-2">{student.name}</h3>
-              <div className="d-flex align-items-center gap-3 mb-3">
-                <Badge bg="success">{student.major}</Badge>
-                <span>
-                  GPA: <strong>{student.gpa.toFixed(2)}</strong>
-                </span>
+            <Col xs={12} md={9}>
+              <h3 className="fw-bold mb-3">Student Details</h3>
+              <div className="table-responsive">
+                <table className="table table-bordered mb-3">
+                  <tbody>
+                    <tr>
+                      <th style={{ width: "180px" }}>Student ID</th>
+                      <td>{student.id}</td>
+                    </tr>
+                    <tr>
+                      <th>Full Name</th>
+                      <td>{student.name}</td>
+                    </tr>
+                    <tr>
+                      <th>Major</th>
+                      <td>
+                        <Badge>{student.major}</Badge>
+                      </td>
+                    </tr>
+                    <tr>
+                      <th>GPA</th>
+                      <td>{student.gpa.toFixed(2)}</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
               <Button
                 as={Link}

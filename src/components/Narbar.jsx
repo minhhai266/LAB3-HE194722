@@ -10,6 +10,7 @@ function Header() {
 
         <NavLink to="/">Home</NavLink>
         <NavLink to="/students">Students</NavLink>
+        <NavLink to="/favorite">Favorites (0)</NavLink>
       </nav>
     </header>
   );
